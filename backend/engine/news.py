@@ -73,7 +73,14 @@ def fetch_bytes(url: str, timeout: float = 8.0) -> bytes:
 
 # ---------- parsing ----------
 
+def _https(url: str) -> str:
+    """Feeds sometimes give http:// links (ESPN previews and recaps); every outlet here serves https, and an http page
+    can't be shown inside our https site."""
+    return "https://" + url[7:] if url.startswith("http://") else url
+
+
 def _article(**kw) -> dict:
+    kw["url"] = _https(kw["url"])
     base = {"description": None, "image": None, "kind": "story", "byline": None, "premium": False, "teams": [],
             "team_story": True}
     base.update(kw)

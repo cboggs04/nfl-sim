@@ -537,3 +537,16 @@ class NewsResponse(BaseModel):
     fetched_at: str | None
     sources: list[NewsSource] = []
     articles: list[NewsArticle]
+
+
+class NewsStory(BaseModel):
+    """GET /api/news/story?team=WAS&id=...: what the in-site story view needs beyond the feed entry."""
+    id: str
+    url: str
+    source: str
+    embeddable: bool                # the outlet lets its page be shown inside our site (X-Frame-Options / CSP)
+    summary: str | None             # AI summary in our own words (engine/summary.py), labeled as such on the page
+    summary_status: Literal["ok", "off", "unavailable", "google"]
+    # ok: summary present; off: no API key configured; unavailable: page couldn't be read, not an article (video,
+    # paywall), or the summarizer failed; google: a Google News link, whose real page we can't reach
+    summary_model: str | None = None
