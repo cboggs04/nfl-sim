@@ -23,6 +23,17 @@ from .live import ESPN_ALIASES
 from .teams import TEAM_NAMES
 
 ESPN_NEWS_URL = "https://site.api.espn.com/apis/site/v2/sports/football/nfl/news?team={team}&limit={limit}"
+ESPN_LEAGUE_URL = "https://site.api.espn.com/apis/site/v2/sports/football/nfl/news?limit={limit}"
+LEAGUE = "NFL"                        # the "Around the league" feed: ESPN's NFL news + a Google News search for "NFL"
+# A plain "NFL" search also returns aggregators and non-English sites, so the league feed keeps Google News stories
+# only from these national outlets. (Team feeds keep every outlet: local papers and team blogs are the point there.)
+LEAGUE_OUTLETS = {
+    "NFL.com", "Yahoo Sports", "CBS Sports", "NBC Sports", "ProFootballTalk", "The Athletic", "The New York Times",
+    "Sports Illustrated", "AP News", "Associated Press", "USA Today", "USA TODAY", "FOX Sports", "Fox Sports",
+    "Bleacher Report", "The Ringer", "The Washington Post", "Reuters", "ESPN", "Los Angeles Times", "Boston Globe",
+    "The Boston Globe", "Chicago Tribune", "SB Nation", "Sporting News", "The Sporting News", "Pro Football Focus",
+    "PFF", "Pro Football Network", "Spotrac", "Forbes", "New York Post", "Newsweek", "The Wall Street Journal",
+}
 GOOGLE_NEWS_URL = "https://news.google.com/rss/search?q={q}&hl=en-US&gl=US&ceid=US:en"
 TEAM_STORY_MAX_TEAMS = 3
 MAX_AGE = timedelta(days=30)          # team-site feeds can carry very old items
@@ -48,12 +59,15 @@ _MEDIA_NS = "{http://search.yahoo.com/mrss/}"
 # ---------- URLs and fetching ----------
 
 def news_url(team: str, limit: int = 50) -> str:
-    """ESPN's news feed filtered to one of our team abbreviations."""
+    """ESPN's news feed filtered to one of our team abbreviations (or the whole league for LEAGUE)."""
+    if team == LEAGUE:
+        return ESPN_LEAGUE_URL.format(limit=limit)
     return ESPN_NEWS_URL.format(team=_ESPN_BY_OURS.get(team, team).lower(), limit=limit)
 
 
 def google_news_url(team: str) -> str:
-    return GOOGLE_NEWS_URL.format(q=urllib.parse.quote_plus(f'"{TEAM_NAMES[team]}" when:7d'))
+    query = '"NFL" when:1d' if team == LEAGUE else f'"{TEAM_NAMES[team]}" when:7d'   # league news moves faster
+    return GOOGLE_NEWS_URL.format(q=urllib.parse.quote_plus(query))
 
 
 def team_site_url(team: str) -> str:
@@ -132,7 +146,7 @@ def parse_espn(data: dict, team: str) -> list[dict]:
             image=(wide or imgs or [{}])[0].get("url"),
             kind="video" if kind == "Media" else "recap" if kind == "Recap" else "preview" if kind == "Preview" else "story",
             byline=a.get("byline") or None, premium=bool(a.get("premium")), teams=teams,
-            team_story=team in teams and len(teams) <= TEAM_STORY_MAX_TEAMS))
+            team_story=team == LEAGUE or (team in teams and len(teams) <= TEAM_STORY_MAX_TEAMS)))
     return out
 
 
@@ -162,7 +176,7 @@ def parse_rss(body: bytes, team: str, source: str | None = None) -> list[dict]:
             id=(it.findtext("guid") or url).strip(), headline=html.unescape(title), url=url, source=outlet,
             published=_iso(_rss_date(it.findtext("pubDate"))),
             description=None if source is None else _plain(it.findtext("description")),   # Google's is just links
-            image=image, teams=[team]))
+            image=image, teams=[] if team == LEAGUE else [team]))
     return out
 
 
@@ -170,6 +184,11 @@ def parse_rss(body: bytes, team: str, source: str | None = None) -> list[dict]:
 
 def _key(headline: str) -> str:
     return re.sub(r"[^a-z0-9]+", "", headline.lower())[:70]
+
+
+def league_filter(items: list[dict]) -> list[dict]:
+    """Google News league stories from LEAGUE_OUTLETS only."""
+    return [a for a in items if a["source"] in LEAGUE_OUTLETS]
 
 
 def merge(lists: list[list[dict]], now: datetime | None = None, limit: int = 150) -> list[dict]:

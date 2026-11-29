@@ -88,3 +88,18 @@ def test_broken_feed_raises_so_the_route_can_skip_it():
     import pytest
     with pytest.raises(ET.ParseError):
         parse_rss(b"<html>not a feed", "WAS")
+
+
+def test_league_feed_urls_and_every_story_counts():
+    from engine.news import LEAGUE
+    assert "team=" not in news_url(LEAGUE) and "%22NFL%22+when%3A1d" in google_news_url(LEAGUE)
+    data = {"articles": [art("Power rankings", ["Washington Commanders", "Dallas Cowboys", "New York Giants", "Buffalo Bills"])]}
+    assert parse_espn(data, LEAGUE)[0]["team_story"]
+    assert parse_rss(GOOGLE, LEAGUE)[0]["teams"] == []
+
+
+def test_league_feed_keeps_national_outlets_only():
+    from engine.news import LEAGUE, league_filter
+    items = parse_rss(GOOGLE, LEAGUE)               # Hogs Haven (a team blog) and commanders.com
+    assert league_filter(items) == []
+    assert league_filter([{"source": "NFL.com"}, {"source": "Some Aggregator"}]) == [{"source": "NFL.com"}]

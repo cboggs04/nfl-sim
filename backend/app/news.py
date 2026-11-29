@@ -12,7 +12,7 @@ from fastapi import APIRouter, HTTPException
 
 from engine.live import LiveCache, fetch_scoreboard
 from engine.article import article_text, can_embed, fetch_page
-from engine.news import fetch_bytes, google_news_url, merge, news_url, parse_espn, parse_rss, team_site_name, team_site_url
+from engine.news import LEAGUE, fetch_bytes, league_filter, google_news_url, merge, news_url, parse_espn, parse_rss, team_site_name, team_site_url
 from engine.summary import MODEL as SUMMARY_MODEL, summaries_enabled, summarize
 from engine.teams import TEAM_NAMES, TEAMS
 
@@ -25,6 +25,11 @@ _pool = ThreadPoolExecutor(max_workers=6)
 
 def _sources(team: str):
     """(name, fetch, parse) for each source, in order of preference for duplicate stories."""
+    if team == LEAGUE:                     # around the league: no team site
+        return [
+            ("ESPN", lambda: fetch_scoreboard(news_url(team)), lambda d: parse_espn(d, team)),
+            ("Google News", lambda: fetch_bytes(google_news_url(team)), lambda b: league_filter(parse_rss(b, team))),
+        ]
     site = team_site_name(team)
     return [
         ("ESPN", lambda: fetch_scoreboard(news_url(team)), lambda d: parse_espn(d, team)),
@@ -51,9 +56,10 @@ _latest: dict[str, list[dict]] = {}      # each team's last merged feed: the onl
 
 @router.get("/news", response_model=NewsResponse)
 def get_news(team: str):
-    """The latest news for one team (our abbreviation, e.g. WAS), newest first, from several outlets."""
+    """The latest news for one team (our abbreviation, e.g. WAS), or around the league (team=NFL), newest first,
+    from several outlets."""
     team = team.upper()
-    if team not in TEAMS:
+    if team not in TEAMS and team != LEAGUE:
         raise HTTPException(404, f"Unknown team '{team}'")
     sources = _sources(team)
     results = list(_pool.map(lambda s: _load(team, *s), sources))
@@ -109,7 +115,7 @@ def get_story(team: str, id: str):
     """Whether a story from the team's feed can be shown inside our site, plus an AI summary of it. Only stories
     in the team's current feed can be opened (the server never fetches a page it didn't get from a news feed)."""
     team = team.upper()
-    if team not in TEAMS:
+    if team not in TEAMS and team != LEAGUE:
         raise HTTPException(404, f"Unknown team '{team}'")
     if team not in _latest:
         get_news(team)
@@ -126,7 +132,7 @@ def get_story(team: str, id: str):
     if url not in _summaries:
         summary = None
         if text and _may_summarize():
-            summary = summarize(article["headline"], article["source"], text, TEAM_NAMES[team])
+            summary = summarize(article["headline"], article["source"], text, TEAM_NAMES.get(team, "NFL"))
         if summary is not None or not text:     # don't cache a failed call: the next visitor tries again
             _summaries[url] = summary
             while len(_summaries) > 2000:
