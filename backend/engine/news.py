@@ -165,7 +165,7 @@ def _key(headline: str) -> str:
     return re.sub(r"[^a-z0-9]+", "", headline.lower())[:70]
 
 
-def merge(lists: list[list[dict]], now: datetime | None = None, limit: int = 80) -> list[dict]:
+def merge(lists: list[list[dict]], now: datetime | None = None, limit: int = 150) -> list[dict]:
     """Merge articles from several sources: drop duplicates (same URL or headline; the copy with a photo and a
     description wins, then the earlier source), drop items dated in the future or older than MAX_AGE, newest first."""
     now = now or datetime.now(timezone.utc)

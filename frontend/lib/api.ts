@@ -1,5 +1,5 @@
 // The ONLY place the frontend talks to the backend. Components import from here.
-import type { BacktestResponse, GameDetail, GamesResponse, LiveResponse, BracketResponse, LeadersResponse, SimTeamResult, TeamRoster, PlayoffGameResponse, SeasonResponse, SimulatedSeason, TeamDetail, TeamDrives, TradeCandidate, WhatIfRequest } from "./types";
+import type { BacktestResponse, GameDetail, GamesResponse, LiveResponse, NewsResponse, BracketResponse, LeadersResponse, SimTeamResult, TeamRoster, PlayoffGameResponse, SeasonResponse, SimulatedSeason, TeamDetail, TeamDrives, TradeCandidate, WhatIfRequest } from "./types";
 
 const BASE = process.env.NEXT_PUBLIC_API_URL ?? "http://localhost:8000";
 // Set NEXT_PUBLIC_USE_MOCK=1 to build the UI without the API running.
@@ -113,4 +113,10 @@ export async function getLive(demo = false, week?: number): Promise<LiveResponse
 export async function getGameDetail(gameId: string): Promise<GameDetail> {
   if (USE_MOCK) throw new Error("Game details need the API running (turn off NEXT_PUBLIC_USE_MOCK).");
   return get<GameDetail>(`/api/games/${encodeURIComponent(gameId)}/detail`);
+}
+
+/** A team's latest news merged from ESPN, Google News and its own site, newest first. Called from the browser. */
+export async function getNews(team: string): Promise<NewsResponse> {
+  if (USE_MOCK) return { team, available: false, fetched_at: null, sources: [], articles: [] };
+  return get<NewsResponse>(`/api/news?team=${encodeURIComponent(team)}`);
 }

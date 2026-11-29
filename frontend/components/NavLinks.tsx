@@ -7,6 +7,7 @@ import { useState } from "react";
 const LINKS = [
   { href: "/", label: "Home" },
   { href: "/scores", label: "Scores" },
+  { href: "/my-team", label: "My team" },
   { href: "/bracket", label: "Playoff simulator" },
   { href: "/leaders", label: "Stat leaders" },
   { href: "/play", label: "Play now" },

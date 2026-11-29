@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
+import FavoriteButton from "@/components/FavoriteButton";
 import GameReplay from "@/components/GameReplay";
 import { LiveBanner, LiveProbCell, LiveProvider, LiveResultCell } from "@/components/LiveSchedule";
 import ColumnChart from "@/components/ColumnChart";
@@ -162,6 +163,7 @@ async function TeamContent({ params }: { params: Promise<{ abbr: string }> }) {
                 <Link href={`/whatif?team=${odds.team}`} className="font-display bg-black/40 px-4 py-1 text-xl text-white ring-1 ring-white/40 hover:bg-black/55">
                   What if…
                 </Link>
+                <FavoriteButton team={odds.team} name={odds.name} />
               </div>
             </div>
           </div>

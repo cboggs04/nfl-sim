@@ -390,3 +390,28 @@ export interface GameDetail {
   weather: string | null;
   broadcast: string | null;
 }
+
+/** One story in a team's news feed. */
+export interface NewsArticle {
+  id: string;
+  headline: string;
+  description: string | null;
+  published: string | null; // UTC ISO
+  url: string; // the full story, on the outlet's site
+  source: string; // outlet: "ESPN", "commanders.com", "Hogs Haven", ...
+  image: string | null;
+  kind: "story" | "video" | "recap" | "preview";
+  byline: string | null;
+  premium: boolean; // ESPN+ only
+  teams: string[];
+  team_story: boolean; // about this team, not a league-wide piece
+}
+
+/** GET /api/news?team=WAS: merged from ESPN, Google News and the team's own site. */
+export interface NewsResponse {
+  team: string;
+  available: boolean; // false if no source answered
+  fetched_at: string | null;
+  sources: { name: string; ok: boolean }[];
+  articles: NewsArticle[];
+}
