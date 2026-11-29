@@ -507,3 +507,26 @@ class GameDetail(BaseModel):
     attendance: int | None = None
     weather: str | None = None
     broadcast: str | None = None
+
+
+class NewsArticle(BaseModel):
+    """One story in a team's news feed (engine/news.py)."""
+    id: str
+    headline: str
+    description: str | None
+    published: str | None           # UTC ISO time
+    url: str                        # the full story on espn.com
+    image: str | None
+    kind: Literal["story", "video", "recap", "preview"]
+    byline: str | None
+    premium: bool                   # ESPN+ only
+    teams: list[str]                # NFL teams the story is about
+    team_story: bool                # about this team (not a league-wide piece)
+
+
+class NewsResponse(BaseModel):
+    """GET /api/news?team=WAS."""
+    team: str
+    available: bool                 # False if the news feed couldn't be reached
+    fetched_at: str | None
+    articles: list[NewsArticle]
