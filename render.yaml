@@ -15,3 +15,7 @@ services:
       # (comma-separated for more than one). Required: the browser blocks the site from calling the API otherwise.
       - key: CORS_ORIGINS
         sync: false
+      # AI summaries of news stories on the My team page (Claude Haiku 5.5). Set in the Render dashboard; without it
+      # summaries are simply off and the rest of the story view still works.
+      - key: ANTHROPIC_API_KEY
+        sync: false

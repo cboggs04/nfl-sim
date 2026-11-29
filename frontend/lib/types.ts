@@ -415,3 +415,14 @@ export interface NewsResponse {
   sources: { name: string; ok: boolean }[];
   articles: NewsArticle[];
 }
+
+/** GET /api/news/story: what the in-site story view needs beyond the feed entry. */
+export interface NewsStory {
+  id: string;
+  url: string;
+  source: string;
+  embeddable: boolean; // the outlet lets its page be shown inside our site
+  summary: string | null; // AI summary in our own words
+  summary_status: "ok" | "off" | "unavailable" | "google";
+  summary_model: string | null;
+}

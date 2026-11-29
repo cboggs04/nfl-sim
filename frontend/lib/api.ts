@@ -1,5 +1,5 @@
 // The ONLY place the frontend talks to the backend. Components import from here.
-import type { BacktestResponse, GameDetail, GamesResponse, LiveResponse, NewsResponse, BracketResponse, LeadersResponse, SimTeamResult, TeamRoster, PlayoffGameResponse, SeasonResponse, SimulatedSeason, TeamDetail, TeamDrives, TradeCandidate, WhatIfRequest } from "./types";
+import type { BacktestResponse, GameDetail, GamesResponse, LiveResponse, NewsResponse, NewsStory, BracketResponse, LeadersResponse, SimTeamResult, TeamRoster, PlayoffGameResponse, SeasonResponse, SimulatedSeason, TeamDetail, TeamDrives, TradeCandidate, WhatIfRequest } from "./types";
 
 const BASE = process.env.NEXT_PUBLIC_API_URL ?? "http://localhost:8000";
 // Set NEXT_PUBLIC_USE_MOCK=1 to build the UI without the API running.
@@ -119,4 +119,10 @@ export async function getGameDetail(gameId: string): Promise<GameDetail> {
 export async function getNews(team: string): Promise<NewsResponse> {
   if (USE_MOCK) return { team, available: false, fetched_at: null, sources: [], articles: [] };
   return get<NewsResponse>(`/api/news?team=${encodeURIComponent(team)}`);
+}
+
+/** One feed story: can the outlet's page be embedded, plus an AI summary (written on first open, then cached). Browser only. */
+export async function getStory(team: string, id: string): Promise<NewsStory> {
+  if (USE_MOCK) throw new Error("Stories need the API running (turn off NEXT_PUBLIC_USE_MOCK).");
+  return get<NewsStory>(`/api/news/story?team=${encodeURIComponent(team)}&id=${encodeURIComponent(id)}`);
 }

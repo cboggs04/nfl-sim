@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import { LiveDot } from "@/components/LiveSchedule";
 import { pct } from "@/components/ProbCell";
+import StoryView from "@/components/StoryView";
 import { combine } from "@/components/scoreParts";
 import TeamLogo from "@/components/TeamLogo";
 import { getNews } from "@/lib/api";
@@ -231,6 +232,7 @@ function NewsFeed({ team }: { team: string }) {
   const [showLeague, setShowLeague] = useState(false);
   const [showAll, setShowAll] = useState(false);
   const [filter, setFilter] = useState<"all" | "espn" | "site" | "other">("all");
+  const [open, setOpen] = useState<NewsArticle | null>(null);
   const [now, setNow] = useState(() => Date.now());
 
   useEffect(() => {
@@ -328,7 +330,7 @@ function NewsFeed({ team }: { team: string }) {
         <ul className="flex flex-col gap-3">
           {mine.map((a) => (
             <li key={a.id}>
-              <ArticleCard a={a} now={now} />
+              <ArticleCard a={a} now={now} onOpen={() => setOpen(a)} />
             </li>
           ))}
         </ul>
@@ -345,12 +347,12 @@ function NewsFeed({ team }: { team: string }) {
           <ul className="divide-y divide-line/60">
             {(showLeague ? league : league.slice(0, 5)).map((a) => (
               <li key={a.id}>
-                <a href={a.url} target="_blank" rel="noopener noreferrer" className="flex items-baseline justify-between gap-3 py-2.5 hover:text-accent-ink">
+                <button onClick={() => setOpen(a)} className="flex w-full items-baseline justify-between gap-3 py-2.5 text-left hover:text-accent-ink">
                   <span className="text-sm font-semibold text-strong">{a.headline}</span>
                   <span className="shrink-0 text-xs text-muted">
                     {a.source} · {timeAgo(a.published, now)}
                   </span>
-                </a>
+                </button>
               </li>
             ))}
           </ul>
@@ -362,18 +364,20 @@ function NewsFeed({ team }: { team: string }) {
         </div>
       )}
 
+      {open && <StoryView article={open} team={team} timeAgo={timeAgo(open.published, now)} onClose={() => setOpen(null)} />}
+
       <p className="mt-6 text-xs text-muted">
-        Merged from ESPN, {site} and Google News{outlets.length > 3 ? ` (${outlets.length} outlets right now, including ${outlets.filter((o) => o !== "ESPN" && o !== site).slice(0, 4).join(", ")})` : ""}. The same story from several outlets shows once. Stories open on the outlet&apos;s site; ESPN+ stories need a subscription.
+        Merged from ESPN, {site} and Google News{outlets.length > 3 ? ` (${outlets.length} outlets right now, including ${outlets.filter((o) => o !== "ESPN" && o !== site).slice(0, 4).join(", ")})` : ""}. The same story from several outlets shows once. Tap a story to read it here: AI summaries are written by Claude from the outlet&apos;s story, and the full story shows from the outlet when it allows that (otherwise it opens on its site).
       </p>
     </section>
   );
 }
 
-function ArticleCard({ a, now }: { a: NewsArticle; now: number }) {
+function ArticleCard({ a, now, onOpen }: { a: NewsArticle; now: number; onOpen: () => void }) {
   const [imgFailed, setImgFailed] = useState(false);
   const kind = KIND_LABEL[a.kind];
   return (
-    <a href={a.url} target="_blank" rel="noopener noreferrer" className="panel group flex gap-3 overflow-hidden p-3 hover:bg-hover sm:gap-4">
+    <button onClick={onOpen} className="panel group flex w-full gap-3 overflow-hidden p-3 text-left hover:bg-hover sm:gap-4">
       {a.image && !imgFailed && (
         <Image
           src={a.image}
@@ -395,6 +399,6 @@ function ArticleCard({ a, now }: { a: NewsArticle; now: number }) {
         <span className="mt-0.5 line-clamp-2 font-semibold text-strong group-hover:text-accent-ink sm:text-lg sm:leading-snug">{a.headline}</span>
         {a.description && <span className="mt-1 hidden text-sm text-muted sm:line-clamp-2">{a.description}</span>}
       </span>
-    </a>
+    </button>
   );
 }
