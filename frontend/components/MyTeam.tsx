@@ -6,6 +6,7 @@ import { useEffect, useState } from "react";
 import { LiveDot } from "@/components/LiveSchedule";
 import { pct } from "@/components/ProbCell";
 import StoryView from "@/components/StoryView";
+import TabButtons from "@/components/TabButtons";
 import { combine } from "@/components/scoreParts";
 import TeamLogo from "@/components/TeamLogo";
 import { getNews } from "@/lib/api";
@@ -226,10 +227,29 @@ function timeAgo(iso: string | null, now: number) {
 
 const KIND_LABEL: Record<NewsArticle["kind"], string | null> = { story: null, video: "Video", recap: "Recap", preview: "Preview" };
 
+/** The news section: the team's own feed and an around-the-league feed, as tabs. */
 function NewsFeed({ team }: { team: string }) {
+  const [tab, setTab] = useState<"team" | "league">("team");
+  const tabs = [
+    { key: "team", label: `${nickname(team)} news` },
+    { key: "league", label: "Around the league" },
+  ];
+  return (
+    <section aria-label="News">
+      <TabButtons tabs={tabs} active={tab} onSelect={(k) => setTab(k as typeof tab)} label="News feeds" idFor={(k) => `news-tab-${k}`} panelIdFor={(k) => `news-panel-${k}`} />
+      <div role="tabpanel" id={`news-panel-${tab}`} aria-labelledby={`news-tab-${tab}`} className="mt-4">
+        {/* key: each feed starts fresh (its own filters and paging) */}
+        <FeedList key={tab} feed={tab === "team" ? team : "NFL"} />
+      </div>
+    </section>
+  );
+}
+
+/** One feed (a team's, or "NFL" for around the league): outlet filters, story cards, tap to open in the story view. */
+function FeedList({ feed }: { feed: string }) {
+  const league = feed === "NFL";
   const [news, setNews] = useState<NewsResponse | null>(null);
   const [failed, setFailed] = useState(false);
-  const [showLeague, setShowLeague] = useState(false);
   const [showAll, setShowAll] = useState(false);
   const [filter, setFilter] = useState<"all" | "espn" | "site" | "other">("all");
   const [open, setOpen] = useState<NewsArticle | null>(null);
@@ -241,7 +261,7 @@ function NewsFeed({ team }: { team: string }) {
     async function load() {
       if (document.hidden) return; // picked up again on visibilitychange
       try {
-        const res = await getNews(team);
+        const res = await getNews(feed);
         if (stopped) return;
         setNews(res);
         setFailed(!res.available);
@@ -264,32 +284,52 @@ function NewsFeed({ team }: { team: string }) {
       clearTimeout(timer);
       document.removeEventListener("visibilitychange", onVisible);
     };
-  }, [team]);
+  }, [feed]);
 
-  const nick = nickname(team);
-  const site = news?.sources[1]?.name ?? "team site"; // the team's own site ("commanders.com")
+  const site = league ? null : (news?.sources.find((x) => x.name !== "ESPN" && x.name !== "Google News")?.name ?? null); // "commanders.com"
   const group = (a: NewsArticle) => (a.source === "ESPN" ? "espn" : a.source === site ? "site" : "other");
-  const allMine = news?.articles.filter((a) => a.team_story) ?? [];
-  const counts = { all: allMine.length, espn: 0, site: 0, other: 0 };
-  for (const a of allMine) counts[group(a)]++;
-  const filtered = filter === "all" ? allMine : allMine.filter((a) => group(a) === filter);
-  const mine = showAll ? filtered : filtered.slice(0, 20);
-  const league = news?.articles.filter((a) => !a.team_story) ?? [];
+  // A team feed shows the team's own stories; league-wide ESPN pieces live in the Around the league tab.
+  const stories = news?.articles.filter((a) => a.team_story) ?? [];
+  const counts = { all: stories.length, espn: 0, site: 0, other: 0 };
+  for (const a of stories) counts[group(a)]++;
+  const filtered = filter === "all" ? stories : stories.filter((a) => group(a) === filter);
+  const shown = showAll ? filtered : filtered.slice(0, 20);
   const down = news?.sources.filter((x) => !x.ok).map((x) => x.name) ?? [];
-  const outlets = [...new Set(allMine.map((a) => a.source))];
+  const outlets = [...new Set(stories.map((a) => a.source))].filter((o) => o !== "ESPN" && o !== site);
   const filters: { key: typeof filter; label: string }[] = [
     { key: "all", label: "All" },
     { key: "espn", label: "ESPN" },
-    { key: "site", label: site },
+    ...(site ? [{ key: "site" as const, label: site }] : []),
     { key: "other", label: "Other outlets" },
   ];
+  const what = league ? "NFL" : nickname(feed);
 
   return (
-    <section aria-labelledby="news-heading">
-      <div className="mb-3 flex flex-wrap items-end justify-between gap-2">
-        <h2 id="news-heading" className="font-display text-3xl text-strong">
-          {nick} news
-        </h2>
+    <div>
+      <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
+        {news && stories.length > 0 ? (
+          <div className="flex flex-wrap gap-1.5" role="group" aria-label="Filter by source">
+            {filters
+              .filter((f) => f.key === "all" || counts[f.key] > 0)
+              .map((f) => (
+                <button
+                  key={f.key}
+                  onClick={() => {
+                    setFilter(f.key);
+                    setShowAll(false);
+                  }}
+                  aria-pressed={filter === f.key}
+                  className={`rounded-full px-3 py-1 text-xs font-semibold ring-1 ${
+                    filter === f.key ? "bg-accent text-on-accent ring-accent" : "bg-panel text-muted ring-line hover:text-strong"
+                  }`}
+                >
+                  {f.label} <span className="opacity-70">{counts[f.key]}</span>
+                </button>
+              ))}
+          </div>
+        ) : (
+          <span />
+        )}
         {news?.fetched_at && <span className="text-xs text-muted">Updated {timeAgo(news.fetched_at, now)} · refreshes every 5 minutes</span>}
       </div>
 
@@ -300,35 +340,13 @@ function NewsFeed({ team }: { team: string }) {
           ))}
         </div>
       )}
-      {news && allMine.length > 0 && (
-        <div className="mb-3 flex flex-wrap gap-1.5" role="group" aria-label="Filter by source">
-          {filters
-            .filter((f) => f.key === "all" || counts[f.key] > 0)
-            .map((f) => (
-              <button
-                key={f.key}
-                onClick={() => {
-                  setFilter(f.key);
-                  setShowAll(false);
-                }}
-                aria-pressed={filter === f.key}
-                className={`rounded-full px-3 py-1 text-xs font-semibold ring-1 ${
-                  filter === f.key ? "bg-accent text-on-accent ring-accent" : "bg-panel text-muted ring-line hover:text-strong"
-                }`}
-              >
-                {f.label} <span className="opacity-70">{counts[f.key]}</span>
-              </button>
-            ))}
-        </div>
-      )}
       {down.length > 0 && news?.available && <p className="mb-3 text-xs text-muted">Not responding right now: {down.join(", ")}. Showing the other sources.</p>}
+      {failed && !shown.length && <p className="panel-flat p-4 text-sm text-muted">The news feed isn&apos;t available right now. Try again in a few minutes.</p>}
+      {news && !failed && !shown.length && <p className="panel-flat p-4 text-sm text-muted">No recent {what} stories.</p>}
 
-      {failed && !mine.length && <p className="panel-flat p-4 text-sm text-muted">The news feed isn&apos;t available right now. It comes from ESPN; try again in a few minutes.</p>}
-      {news && !failed && !mine.length && <p className="panel-flat p-4 text-sm text-muted">No recent {nick} stories.</p>}
-
-      {mine.length > 0 && (
+      {shown.length > 0 && (
         <ul className="flex flex-col gap-3">
-          {mine.map((a) => (
+          {shown.map((a) => (
             <li key={a.id}>
               <ArticleCard a={a} now={now} onOpen={() => setOpen(a)} />
             </li>
@@ -341,35 +359,17 @@ function NewsFeed({ team }: { team: string }) {
         </button>
       )}
 
-      {league.length > 0 && (
-        <div className="mt-8">
-          <h3 className="mb-2 border-b border-line pb-1.5 text-xs font-semibold tracking-widest text-muted uppercase">Around the league</h3>
-          <ul className="divide-y divide-line/60">
-            {(showLeague ? league : league.slice(0, 5)).map((a) => (
-              <li key={a.id}>
-                <button onClick={() => setOpen(a)} className="flex w-full items-baseline justify-between gap-3 py-2.5 text-left hover:text-accent-ink">
-                  <span className="text-sm font-semibold text-strong">{a.headline}</span>
-                  <span className="shrink-0 text-xs text-muted">
-                    {a.source} · {timeAgo(a.published, now)}
-                  </span>
-                </button>
-              </li>
-            ))}
-          </ul>
-          {league.length > 5 && (
-            <button onClick={() => setShowLeague(!showLeague)} className="mt-2 text-sm font-semibold text-accent-ink hover:underline">
-              {showLeague ? "Show fewer" : `Show ${league.length - 5} more`}
-            </button>
-          )}
-        </div>
-      )}
-
-      {open && <StoryView article={open} team={team} timeAgo={timeAgo(open.published, now)} onClose={() => setOpen(null)} />}
+      {open && <StoryView article={open} team={feed} timeAgo={timeAgo(open.published, now)} onClose={() => setOpen(null)} />}
 
       <p className="mt-6 text-xs text-muted">
-        Merged from ESPN, {site} and Google News{outlets.length > 3 ? ` (${outlets.length} outlets right now, including ${outlets.filter((o) => o !== "ESPN" && o !== site).slice(0, 4).join(", ")})` : ""}. The same story from several outlets shows once. Tap a story to read it here: AI summaries are written by Claude from the outlet&apos;s story, and the full story shows from the outlet when it allows that (otherwise it opens on its site).
+        {league
+          ? "Merged from ESPN's NFL news and Google News (national outlets only)"
+          : `Merged from ESPN, ${site ?? "the team site"} and Google News`}
+        {outlets.length > 0 ? `, including ${outlets.slice(0, 4).join(", ")}` : ""}. The same story from several outlets shows once. Tap a story to read it
+        here: AI summaries are written by Claude from the outlet&apos;s story, and the full story shows from the outlet when it allows that (otherwise it
+        opens on its site).
       </p>
-    </section>
+    </div>
   );
 }
 
