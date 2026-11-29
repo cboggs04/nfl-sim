@@ -515,18 +515,25 @@ class NewsArticle(BaseModel):
     headline: str
     description: str | None
     published: str | None           # UTC ISO time
-    url: str                        # the full story on espn.com
+    url: str                        # the full story (on the outlet's site)
+    source: str                     # outlet: "ESPN", "Commanders.com", "Hogs Haven", ...
     image: str | None
     kind: Literal["story", "video", "recap", "preview"]
     byline: str | None
-    premium: bool                   # ESPN+ only
+    premium: bool                   # ESPN+ only (ESPN stories)
     teams: list[str]                # NFL teams the story is about
     team_story: bool                # about this team (not a league-wide piece)
 
 
+class NewsSource(BaseModel):
+    name: str                       # "ESPN", "Google News", "Commanders.com"
+    ok: bool                        # answered on the last try
+
+
 class NewsResponse(BaseModel):
-    """GET /api/news?team=WAS."""
+    """GET /api/news?team=WAS: the team's news merged from several sources (engine/news.py)."""
     team: str
-    available: bool                 # False if the news feed couldn't be reached
+    available: bool                 # False if no source could be reached
     fetched_at: str | None
+    sources: list[NewsSource] = []
     articles: list[NewsArticle]
