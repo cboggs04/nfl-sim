@@ -1,4 +1,5 @@
 import Link from "next/link";
+import MyTeamCardBody from "@/components/MyTeamCardBody";
 
 const ICON_PROPS = { width: 22, height: 22, viewBox: "0 0 24 24", fill: "none", stroke: "currentColor", strokeWidth: 1.8, strokeLinecap: "round", strokeLinejoin: "round", "aria-hidden": true } as const;
 
@@ -11,6 +12,16 @@ const FEATURES = [
       <svg {...ICON_PROPS}>
         <rect x="3" y="5" width="18" height="14" rx="2" />
         <path d="M12 5v14M7 10v4M15.5 10h2v4h-2z" />
+      </svg>
+    ),
+  },
+  {
+    href: "/my-team",
+    title: "My team",
+    blurb: "", // filled in by MyTeamCardBody (it shows the viewer's favorite team)
+    icon: (
+      <svg {...ICON_PROPS}>
+        <path d="M12 3l2.6 5.4 5.9.9-4.3 4.1 1 5.9L12 16.5l-5.2 2.8 1-5.9-4.3-4.1 5.9-.9z" />
       </svg>
     ),
   },
@@ -73,18 +84,24 @@ const FEATURES = [
 /** A row of cards that says what the site can do and links to each part. */
 export default function FeatureCards() {
   return (
-    <nav aria-label="What you can do here" className="grid grid-cols-2 gap-2 sm:grid-cols-3 sm:gap-3 lg:grid-cols-6">
+    <nav aria-label="What you can do here" className="grid grid-cols-2 gap-2 sm:grid-cols-4 sm:gap-3">
       {FEATURES.map((f) => (
         <Link
           key={f.title}
           href={f.href}
-          className="group panel-flat flex items-center gap-3 p-3 sm:items-start transition-colors hover:bg-hover focus-visible:outline-2 focus-visible:outline-accent"
+          className="group panel-flat flex items-center gap-3 p-3 sm:items-start transition-colors last:col-span-2 hover:bg-hover focus-visible:outline-2 focus-visible:outline-accent"
         >
-          <span className="flex h-9 w-9 shrink-0 sm:mt-0.5 items-center justify-center rounded-md bg-accent/12 text-accent-ink ring-1 ring-accent/25">{f.icon}</span>
-          <span className="min-w-0">
-            <span className="font-display block text-xl leading-tight text-strong group-hover:text-accent-ink">{f.title}</span>
-            <span className="mt-0.5 hidden text-xs leading-snug text-muted sm:block">{f.blurb}</span>
-          </span>
+          {f.href === "/my-team" ? (
+            <MyTeamCardBody icon={f.icon} />
+          ) : (
+            <>
+              <span className="flex h-9 w-9 shrink-0 sm:mt-0.5 items-center justify-center rounded-md bg-accent/12 text-accent-ink ring-1 ring-accent/25">{f.icon}</span>
+              <span className="min-w-0">
+                <span className="font-display block text-xl leading-tight text-strong group-hover:text-accent-ink">{f.title}</span>
+                <span className="mt-0.5 hidden text-xs leading-snug text-muted sm:block">{f.blurb}</span>
+              </span>
+            </>
+          )}
         </Link>
       ))}
     </nav>
