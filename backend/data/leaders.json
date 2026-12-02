@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "generated_at": "2026-11-30T18:46:44+00:00",
+ "generated_at": "2026-12-02T00:44:12+00:00",
  "n_sims": 500,
  "leaders": {
   "passing_yards": [
@@ -12,7 +12,7 @@
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/gnnvcgui1cijybukk2w7",
     "current": 3236.0,
     "projected": 4796.2,
-    "p_lead": 0.514
+    "p_lead": 0.448
    },
    {
     "id": "00-0033077",
@@ -22,7 +22,7 @@
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/yvscmqq1qki8zfsemmcd",
     "current": 3340.0,
     "projected": 4624.4,
-    "p_lead": 0.154
+    "p_lead": 0.176
    },
    {
     "id": "00-0033106",
@@ -32,7 +32,7 @@
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/kaicbot8qhzrvddilbtp",
     "current": 3029.0,
     "projected": 4557.3,
-    "p_lead": 0.138
+    "p_lead": 0.132
    },
    {
     "id": "00-0036264",
@@ -42,7 +42,7 @@
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/thz8stjkbjwddxqnozi5",
     "current": 3036.0,
     "projected": 4515.6,
-    "p_lead": 0.086
+    "p_lead": 0.11
    },
    {
     "id": "00-0039163",
@@ -52,7 +52,17 @@
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tt4zrtxlhifaljhj0rn7",
     "current": 3002.0,
     "projected": 4458.2,
-    "p_lead": 0.052
+    "p_lead": 0.07
+   },
+   {
+    "id": "00-0039150",
+    "name": "Bryce Young",
+    "team": "CAR",
+    "position": "QB",
+    "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/vcvhmxvxw2a3armle0af",
+    "current": 2955.0,
+    "projected": 4357.8,
+    "p_lead": 0.012
    },
    {
     "id": "00-0033873",
@@ -62,7 +72,7 @@
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/wdckwtob1lybvkmxnf7p",
     "current": 2883.0,
     "projected": 4338.4,
-    "p_lead": 0.014
+    "p_lead": 0.03
    },
    {
     "id": "00-0029604",
@@ -72,17 +82,7 @@
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/za7cynvpwlsro1tsaijk",
     "current": 2968.0,
     "projected": 4264.2,
-    "p_lead": 0.008
-   },
-   {
-    "id": "00-0039150",
-    "name": "Bryce Young",
-    "team": "CAR",
-    "position": "QB",
-    "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/vcvhmxvxw2a3armle0af",
-    "current": 2651.0,
-    "projected": 4261.3,
-    "p_lead": 0.014
+    "p_lead": 0.004
    },
    {
     "id": "00-0036971",
@@ -92,7 +92,7 @@
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/k9uzdernqkx7oquy7dkg",
     "current": 2843.0,
     "projected": 4258.0,
-    "p_lead": 0.016
+    "p_lead": 0.004
    },
    {
     "id": "00-0026498",
@@ -102,7 +102,7 @@
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/jwpkjfrkzufdyh8u1mg7",
     "current": 2763.0,
     "projected": 4195.3,
-    "p_lead": 0.004
+    "p_lead": 0.012
    }
   ],
   "passing_tds": [
@@ -114,7 +114,7 @@
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/gnnvcgui1cijybukk2w7",
     "current": 30.0,
     "projected": 41.2,
-    "p_lead": 0.748
+    "p_lead": 0.766
    },
    {
     "id": "00-0033077",
@@ -124,7 +124,7 @@
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/yvscmqq1qki8zfsemmcd",
     "current": 27.0,
     "projected": 35.8,
-    "p_lead": 0.1
+    "p_lead": 0.068
    },
    {
     "id": "00-0039163",
@@ -134,7 +134,7 @@
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tt4zrtxlhifaljhj0rn7",
     "current": 24.0,
     "projected": 33.9,
-    "p_lead": 0.046
+    "p_lead": 0.054
    },
    {
     "id": "00-0033873",
@@ -144,7 +144,7 @@
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/wdckwtob1lybvkmxnf7p",
     "current": 22.0,
     "projected": 31.8,
-    "p_lead": 0.01
+    "p_lead": 0.016
    },
    {
     "id": "00-0029604",
@@ -154,7 +154,7 @@
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/za7cynvpwlsro1tsaijk",
     "current": 23.0,
     "projected": 31.7,
-    "p_lead": 0.014
+    "p_lead": 0.03
    },
    {
     "id": "00-0036971",
@@ -164,7 +164,7 @@
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/k9uzdernqkx7oquy7dkg",
     "current": 22.0,
     "projected": 31.6,
-    "p_lead": 0.028
+    "p_lead": 0.008
    },
    {
     "id": "00-0033106",
@@ -174,7 +174,7 @@
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/kaicbot8qhzrvddilbtp",
     "current": 21.0,
     "projected": 31.1,
-    "p_lead": 0.024
+    "p_lead": 0.028
    },
    {
     "id": "00-0036264",
@@ -184,7 +184,17 @@
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/thz8stjkbjwddxqnozi5",
     "current": 21.0,
     "projected": 30.8,
-    "p_lead": 0.014
+    "p_lead": 0.018
+   },
+   {
+    "id": "00-0039150",
+    "name": "Bryce Young",
+    "team": "CAR",
+    "position": "QB",
+    "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/vcvhmxvxw2a3armle0af",
+    "current": 20.0,
+    "projected": 29.3,
+    "p_lead": 0.01
    },
    {
     "id": "00-0026498",
@@ -195,16 +205,6 @@
     "current": 19.0,
     "projected": 28.7,
     "p_lead": 0.0
-   },
-   {
-    "id": "00-0039150",
-    "name": "Bryce Young",
-    "team": "CAR",
-    "position": "QB",
-    "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/vcvhmxvxw2a3armle0af",
-    "current": 18.0,
-    "projected": 28.6,
-    "p_lead": 0.006
    }
   ],
   "receiving_yards": [
@@ -216,7 +216,7 @@
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/yx1xjrupbqdknnjaq4a6",
     "current": 1345.0,
     "projected": 2046.1,
-    "p_lead": 0.954
+    "p_lead": 0.97
    },
    {
     "id": "00-0036358",
@@ -226,7 +226,7 @@
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/mbblzwtynxr15ovzkevi",
     "current": 1242.0,
     "projected": 1725.9,
-    "p_lead": 0.038
+    "p_lead": 0.03
    },
    {
     "id": "00-0037239",
@@ -236,7 +236,7 @@
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/u1wdmijwkbobujmw7kbb",
     "current": 995.0,
     "projected": 1506.9,
-    "p_lead": 0.002
+    "p_lead": 0.0
    },
    {
     "id": "00-0038124",
@@ -266,7 +266,7 @@
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/qya3dtjb5kgofcuj2tuw",
     "current": 924.0,
     "projected": 1425.6,
-    "p_lead": 0.002
+    "p_lead": 0.0
    },
    {
     "id": "00-0037238",
@@ -276,7 +276,7 @@
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/y5mkxrljhsglpwl3ky94",
     "current": 909.0,
     "projected": 1389.5,
-    "p_lead": 0.004
+    "p_lead": 0.0
    },
    {
     "id": "00-0040667",
@@ -318,7 +318,7 @@
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/yx1xjrupbqdknnjaq4a6",
     "current": 11.0,
     "projected": 15.6,
-    "p_lead": 0.672
+    "p_lead": 0.648
    },
    {
     "id": "00-0036358",
@@ -328,7 +328,7 @@
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/mbblzwtynxr15ovzkevi",
     "current": 9.0,
     "projected": 12.0,
-    "p_lead": 0.076
+    "p_lead": 0.078
    },
    {
     "id": "00-0036963",
@@ -338,7 +338,7 @@
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fd8nwhm6pvxfyzphzl6i",
     "current": 8.0,
     "projected": 11.3,
-    "p_lead": 0.07
+    "p_lead": 0.088
    },
    {
     "id": "00-0038124",
@@ -348,7 +348,7 @@
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tumeg4d32sirkab2xzu5",
     "current": 8.0,
     "projected": 11.3,
-    "p_lead": 0.056
+    "p_lead": 0.068
    },
    {
     "id": "00-0033288",
@@ -358,7 +358,7 @@
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/vkicdglglkyukgyxtmpx",
     "current": 8.0,
     "projected": 10.9,
-    "p_lead": 0.052
+    "p_lead": 0.038
    },
    {
     "id": "00-0036900",
@@ -368,7 +368,7 @@
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/qya3dtjb5kgofcuj2tuw",
     "current": 7.0,
     "projected": 10.2,
-    "p_lead": 0.024
+    "p_lead": 0.044
    },
    {
     "id": "00-0037838",
@@ -378,7 +378,7 @@
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/b1pahldt9ixp9lssxi2d",
     "current": 7.0,
     "projected": 9.4,
-    "p_lead": 0.012
+    "p_lead": 0.004
    },
    {
     "id": "00-0036410",
@@ -398,7 +398,7 @@
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/byiptqggtglvy5qrw5wp",
     "current": 6.0,
     "projected": 8.5,
-    "p_lead": 0.01
+    "p_lead": 0.002
    },
    {
     "id": "00-0037744",
@@ -408,7 +408,7 @@
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/psasp10nn5pcvkli9kil",
     "current": 6.0,
     "projected": 8.4,
-    "p_lead": 0.004
+    "p_lead": 0.008
    }
   ],
   "rushing_yards": [
@@ -420,7 +420,7 @@
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cursejnmmp1i9hnxihkj",
     "current": 1303.0,
     "projected": 1943.9,
-    "p_lead": 0.8
+    "p_lead": 0.776
    },
    {
     "id": "00-0037248",
@@ -430,7 +430,7 @@
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/anjbznqb9i21wzcgrtbs",
     "current": 1177.0,
     "projected": 1794.4,
-    "p_lead": 0.19
+    "p_lead": 0.208
    },
    {
     "id": "00-0038542",
@@ -440,7 +440,7 @@
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/zaxetgy0p0ul6evlsf63",
     "current": 1102.0,
     "projected": 1677.1,
-    "p_lead": 0.01
+    "p_lead": 0.014
    },
    {
     "id": "00-0039361",
@@ -448,9 +448,9 @@
     "team": "TB",
     "position": "RB",
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/vkc00rvnix3f2b96vkwo",
-    "current": 893.0,
-    "projected": 1459.2,
-    "p_lead": 0.0
+    "current": 1037.0,
+    "projected": 1549.0,
+    "p_lead": 0.002
    },
    {
     "id": "00-0036555",
@@ -458,8 +458,8 @@
     "team": "CAR",
     "position": "RB",
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/rzsvnt0pxsaize2ndhxm",
-    "current": 831.0,
-    "projected": 1325.1,
+    "current": 1029.0,
+    "projected": 1506.3,
     "p_lead": 0.0
    },
    {
@@ -522,7 +522,17 @@
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cursejnmmp1i9hnxihkj",
     "current": 16.0,
     "projected": 21.5,
-    "p_lead": 0.768
+    "p_lead": 0.7
+   },
+   {
+    "id": "00-0036555",
+    "name": "Chuba Hubbard",
+    "team": "CAR",
+    "position": "RB",
+    "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/rzsvnt0pxsaize2ndhxm",
+    "current": 12.0,
+    "projected": 15.9,
+    "p_lead": 0.04
    },
    {
     "id": "00-0037248",
@@ -532,7 +542,7 @@
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/anjbznqb9i21wzcgrtbs",
     "current": 11.0,
     "projected": 15.8,
-    "p_lead": 0.086
+    "p_lead": 0.12
    },
    {
     "id": "00-0036997",
@@ -542,7 +552,7 @@
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xvwroirev2kie6oiphtz",
     "current": 12.0,
     "projected": 15.1,
-    "p_lead": 0.01
+    "p_lead": 0.018
    },
    {
     "id": "00-0034857",
@@ -552,7 +562,7 @@
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ynrhq9iv30ysjpwmrfdv",
     "current": 11.0,
     "projected": 15.0,
-    "p_lead": 0.076
+    "p_lead": 0.064
    },
    {
     "id": "00-0036275",
@@ -562,7 +572,7 @@
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/owpmwzoilitcodc6cmxo",
     "current": 11.0,
     "projected": 14.4,
-    "p_lead": 0.012
+    "p_lead": 0.022
    },
    {
     "id": "00-0033280",
@@ -572,7 +582,7 @@
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/st82s2ytyzanatcmkqck",
     "current": 11.0,
     "projected": 14.3,
-    "p_lead": 0.014
+    "p_lead": 0.012
    },
    {
     "id": "00-0032764",
@@ -582,7 +592,17 @@
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tm79x0iknqg6hms3ypyt",
     "current": 11.0,
     "projected": 14.2,
-    "p_lead": 0.012
+    "p_lead": 0.006
+   },
+   {
+    "id": "00-0039361",
+    "name": "Bucky Irving",
+    "team": "TB",
+    "position": "RB",
+    "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/vkc00rvnix3f2b96vkwo",
+    "current": 10.0,
+    "projected": 13.9,
+    "p_lead": 0.01
    },
    {
     "id": "00-0036223",
@@ -592,27 +612,7 @@
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/d7pmatz5wylijbsplnkg",
     "current": 10.0,
     "projected": 13.2,
-    "p_lead": 0.008
-   },
-   {
-    "id": "00-0036555",
-    "name": "Chuba Hubbard",
-    "team": "CAR",
-    "position": "RB",
-    "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/rzsvnt0pxsaize2ndhxm",
-    "current": 9.0,
-    "projected": 13.0,
-    "p_lead": 0.002
-   },
-   {
-    "id": "00-0039361",
-    "name": "Bucky Irving",
-    "team": "TB",
-    "position": "RB",
-    "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/vkc00rvnix3f2b96vkwo",
-    "current": 8.0,
-    "projected": 12.2,
-    "p_lead": 0.008
+    "p_lead": 0.006
    }
   ]
  },
@@ -625,7 +625,7 @@
     "position": "RB",
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cursejnmmp1i9hnxihkj",
     "rookie": false,
-    "prob": 0.36,
+    "prob": 0.316,
     "proj": {
      "carries": 363.6,
      "rushing_yards": 1943.9,
@@ -660,7 +660,7 @@
     "position": "QB",
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ynrhq9iv30ysjpwmrfdv",
     "rookie": false,
-    "prob": 0.218,
+    "prob": 0.252,
     "proj": {
      "completions": 307.7,
      "attempts": 484.1,
@@ -678,7 +678,7 @@
     "position": "RB",
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/st82s2ytyzanatcmkqck",
     "rookie": false,
-    "prob": 0.026,
+    "prob": 0.024,
     "proj": {
      "carries": 222.2,
      "rushing_yards": 975.4,
@@ -689,36 +689,38 @@
     }
    },
    {
-    "id": "00-0033106",
-    "name": "Jared Goff",
-    "team": "DET",
-    "position": "QB",
-    "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/kaicbot8qhzrvddilbtp",
+    "id": "00-0037248",
+    "name": "James Cook",
+    "team": "BUF",
+    "position": "RB",
+    "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/anjbznqb9i21wzcgrtbs",
     "rookie": false,
-    "prob": 0.018,
+    "prob": 0.016,
     "proj": {
-     "completions": 377.3,
-     "attempts": 555.3,
-     "passing_yards": 4557.3,
-     "passing_tds": 31.1,
-     "passing_interceptions": 7.6,
-     "rushing_yards": 66.1,
-     "rushing_tds": 1.3
+     "carries": 365.7,
+     "rushing_yards": 1794.4,
+     "rushing_tds": 15.8,
+     "receptions": 23.8,
+     "receiving_yards": 193.7,
+     "receiving_tds": 0.3
     }
    },
    {
-    "id": "00-0038543",
-    "name": "Jaxon Smith-Njigba",
-    "team": "SEA",
-    "position": "WR",
-    "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/yx1xjrupbqdknnjaq4a6",
+    "id": "00-0033873",
+    "name": "Patrick Mahomes",
+    "team": "KC",
+    "position": "QB",
+    "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/wdckwtob1lybvkmxnf7p",
     "rookie": false,
-    "prob": 0.014,
+    "prob": 0.016,
     "proj": {
-     "targets": 178.5,
-     "receptions": 131.2,
-     "receiving_yards": 2046.1,
-     "receiving_tds": 15.6
+     "completions": 365.4,
+     "attempts": 554.8,
+     "passing_yards": 4338.4,
+     "passing_tds": 31.8,
+     "passing_interceptions": 6.5,
+     "rushing_yards": 178.7,
+     "rushing_tds": 1.8
     }
    }
   ],
@@ -730,7 +732,7 @@
     "position": "RB",
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cursejnmmp1i9hnxihkj",
     "rookie": false,
-    "prob": 0.618,
+    "prob": 0.652,
     "proj": {
      "carries": 363.6,
      "rushing_yards": 1943.9,
@@ -747,7 +749,7 @@
     "position": "WR",
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/yx1xjrupbqdknnjaq4a6",
     "rookie": false,
-    "prob": 0.232,
+    "prob": 0.216,
     "proj": {
      "targets": 178.5,
      "receptions": 131.2,
@@ -762,7 +764,7 @@
     "position": "RB",
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/st82s2ytyzanatcmkqck",
     "rookie": false,
-    "prob": 0.07,
+    "prob": 0.054,
     "proj": {
      "carries": 222.2,
      "rushing_yards": 975.4,
@@ -773,13 +775,30 @@
     }
    },
    {
+    "id": "00-0036555",
+    "name": "Chuba Hubbard",
+    "team": "CAR",
+    "position": "RB",
+    "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/rzsvnt0pxsaize2ndhxm",
+    "rookie": false,
+    "prob": 0.026,
+    "proj": {
+     "carries": 314.2,
+     "rushing_yards": 1506.3,
+     "rushing_tds": 15.9,
+     "receptions": 52.3,
+     "receiving_yards": 401.3,
+     "receiving_tds": 2.8
+    }
+   },
+   {
     "id": "00-0038542",
     "name": "Bijan Robinson",
     "team": "ATL",
     "position": "RB",
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/zaxetgy0p0ul6evlsf63",
     "rookie": false,
-    "prob": 0.026,
+    "prob": 0.024,
     "proj": {
      "carries": 322.8,
      "rushing_yards": 1677.1,
@@ -790,30 +809,13 @@
     }
    },
    {
-    "id": "00-0037248",
-    "name": "James Cook",
-    "team": "BUF",
-    "position": "RB",
-    "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/anjbznqb9i21wzcgrtbs",
-    "rookie": false,
-    "prob": 0.026,
-    "proj": {
-     "carries": 365.7,
-     "rushing_yards": 1794.4,
-     "rushing_tds": 15.8,
-     "receptions": 23.8,
-     "receiving_yards": 193.7,
-     "receiving_tds": 0.3
-    }
-   },
-   {
     "id": "00-0036358",
     "name": "CeeDee Lamb",
     "team": "DAL",
     "position": "WR",
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/mbblzwtynxr15ovzkevi",
     "rookie": false,
-    "prob": 0.012,
+    "prob": 0.014,
     "proj": {
      "targets": 198.2,
      "receptions": 131.5,
@@ -830,7 +832,7 @@
     "position": "LB",
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cyhqf4lgtizbm9j7lged",
     "rookie": false,
-    "prob": 0.24,
+    "prob": 0.244,
     "proj": {
      "tackles": 49.1,
      "def_tackles_for_loss": 19.0,
@@ -846,13 +848,45 @@
     "position": "DL",
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ar9k2r2btzzb10zc0xja",
     "rookie": false,
-    "prob": 0.234,
+    "prob": 0.194,
     "proj": {
      "tackles": 62.0,
      "def_tackles_for_loss": 22.8,
      "def_sacks": 17.2,
      "def_interceptions": 0.0,
      "def_pass_defended": 1.6
+    }
+   },
+   {
+    "id": "00-0038133",
+    "name": "Boye Mafe",
+    "team": "CIN",
+    "position": "DL",
+    "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fkiu8drhb66rzmqjeg7w",
+    "rookie": false,
+    "prob": 0.128,
+    "proj": {
+     "tackles": 47.8,
+     "def_tackles_for_loss": 18.8,
+     "def_sacks": 16.5,
+     "def_interceptions": 0.0,
+     "def_pass_defended": 1.8
+    }
+   },
+   {
+    "id": "00-0041026",
+    "name": "David Bailey",
+    "team": "NYJ",
+    "position": "LB",
+    "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bzanl4jdvmkvsdmsyxwg",
+    "rookie": true,
+    "prob": 0.114,
+    "proj": {
+     "tackles": 75.0,
+     "def_tackles_for_loss": 19.8,
+     "def_sacks": 16.3,
+     "def_interceptions": 0.0,
+     "def_pass_defended": 5.7
     }
    },
    {
@@ -872,45 +906,13 @@
     }
    },
    {
-    "id": "00-0041026",
-    "name": "David Bailey",
-    "team": "NYJ",
-    "position": "LB",
-    "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bzanl4jdvmkvsdmsyxwg",
-    "rookie": true,
-    "prob": 0.102,
-    "proj": {
-     "tackles": 75.0,
-     "def_tackles_for_loss": 19.8,
-     "def_sacks": 16.3,
-     "def_interceptions": 0.0,
-     "def_pass_defended": 5.7
-    }
-   },
-   {
-    "id": "00-0038133",
-    "name": "Boye Mafe",
-    "team": "CIN",
-    "position": "DL",
-    "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fkiu8drhb66rzmqjeg7w",
-    "rookie": false,
-    "prob": 0.094,
-    "proj": {
-     "tackles": 47.8,
-     "def_tackles_for_loss": 18.8,
-     "def_sacks": 16.5,
-     "def_interceptions": 0.0,
-     "def_pass_defended": 1.8
-    }
-   },
-   {
     "id": "00-0037192",
     "name": "George Karlaftis",
     "team": "KC",
     "position": "DL",
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/deudgtxl8ofjcz8zpzzi",
     "rookie": false,
-    "prob": 0.084,
+    "prob": 0.09,
     "proj": {
      "tackles": 59.1,
      "def_tackles_for_loss": 17.9,
@@ -928,7 +930,7 @@
     "position": "RB",
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/avdz4njz1slqn7ktqcuq",
     "rookie": true,
-    "prob": 0.768,
+    "prob": 0.786,
     "proj": {
      "carries": 135.3,
      "rushing_yards": 597.9,
@@ -945,7 +947,7 @@
     "position": "RB",
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/qbauucaxakkhtxihuvmr",
     "rookie": true,
-    "prob": 0.124,
+    "prob": 0.114,
     "proj": {
      "carries": 135.9,
      "rushing_yards": 518.3,
@@ -968,21 +970,6 @@
      "receptions": 68.4,
      "receiving_yards": 951.0,
      "receiving_tds": 3.8
-    }
-   },
-   {
-    "id": "00-0041040",
-    "name": "Antonio Williams",
-    "team": "WAS",
-    "position": "WR",
-    "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/noywrsgaqoqlv64c12yw",
-    "rookie": true,
-    "prob": 0.006,
-    "proj": {
-     "targets": 86.1,
-     "receptions": 63.0,
-     "receiving_yards": 737.8,
-     "receiving_tds": 3.4
     }
    },
    {
@@ -1014,6 +1001,21 @@
      "receiving_yards": 791.6,
      "receiving_tds": 3.5
     }
+   },
+   {
+    "id": "00-0041040",
+    "name": "Antonio Williams",
+    "team": "WAS",
+    "position": "WR",
+    "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/noywrsgaqoqlv64c12yw",
+    "rookie": true,
+    "prob": 0.002,
+    "proj": {
+     "targets": 86.1,
+     "receptions": 63.0,
+     "receiving_yards": 737.8,
+     "receiving_tds": 3.4
+    }
    }
   ],
   "droy": [
@@ -1024,7 +1026,7 @@
     "position": "LB",
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bzanl4jdvmkvsdmsyxwg",
     "rookie": true,
-    "prob": 0.82,
+    "prob": 0.818,
     "proj": {
      "tackles": 75.0,
      "def_tackles_for_loss": 19.8,
@@ -1040,7 +1042,7 @@
     "position": "LB",
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tvhqfy34evkal6zpu9to",
     "rookie": true,
-    "prob": 0.144,
+    "prob": 0.14,
     "proj": {
      "tackles": 144.5,
      "def_tackles_for_loss": 13.8,
@@ -1056,7 +1058,7 @@
     "position": "DB",
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/lkqxlsmgrd6zfnxvwfph",
     "rookie": true,
-    "prob": 0.014,
+    "prob": 0.024,
     "proj": {
      "tackles": 107.6,
      "def_tackles_for_loss": 4.6,
@@ -1072,7 +1074,7 @@
     "position": "LB",
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cl0rhuy0xdtwwu2fq2os",
     "rookie": true,
-    "prob": 0.008,
+    "prob": 0.014,
     "proj": {
      "tackles": 24.6,
      "def_tackles_for_loss": 7.7,
@@ -1088,7 +1090,7 @@
     "position": "LB",
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ew3ilkxo5ub3bnzisc2t",
     "rookie": true,
-    "prob": 0.008,
+    "prob": 0.002,
     "proj": {
      "tackles": 156.8,
      "def_tackles_for_loss": 9.2,
@@ -1104,7 +1106,7 @@
     "position": "LB",
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/pfj4ln4kaoimfwezeviq",
     "rookie": true,
-    "prob": 0.004,
+    "prob": 0.002,
     "proj": {
      "tackles": 47.6,
      "def_tackles_for_loss": 6.1,
