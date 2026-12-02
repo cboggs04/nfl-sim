@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "n_sims": 20000,
- "generated_at": "2026-12-02T00:44:00+00:00",
+ "generated_at": "2026-12-02T09:36:07+00:00",
  "games_played": 179,
  "games_total": 272,
  "teams": [
@@ -1273,7 +1273,7 @@
    "p_conference": 0.0,
    "p_super_bowl": 0.0,
    "qb": "Joe Milton III",
-   "qb_headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tsj9lobse1gxzanf39dt",
+   "qb_headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/q1lvxvmbqvuugstosnv1",
    "qb_adj": -23.8
   },
   {
