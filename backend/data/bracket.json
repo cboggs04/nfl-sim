@@ -10,19 +10,23 @@
      "teams": [
       {
        "team": "BUF",
-       "prob": 0.8404
+       "prob": 0.83785
       },
       {
        "team": "DEN",
-       "prob": 0.09785
+       "prob": 0.095
       },
       {
        "team": "CIN",
-       "prob": 0.0316
+       "prob": 0.0293
       },
       {
        "team": "JAX",
-       "prob": 0.0221
+       "prob": 0.02075
+      },
+      {
+       "team": "KC",
+       "prob": 0.0162
       }
      ]
     },
@@ -31,27 +35,27 @@
      "teams": [
       {
        "team": "CIN",
-       "prob": 0.29305
-      },
-      {
-       "team": "DEN",
-       "prob": 0.2395
-      },
-      {
-       "team": "JAX",
-       "prob": 0.21055
+       "prob": 0.2588
       },
       {
        "team": "KC",
-       "prob": 0.1168
+       "prob": 0.20975
+      },
+      {
+       "team": "DEN",
+       "prob": 0.20695
+      },
+      {
+       "team": "JAX",
+       "prob": 0.18805
       },
       {
        "team": "BUF",
-       "prob": 0.11045
+       "prob": 0.1141
       },
       {
        "team": "PIT",
-       "prob": 0.0295
+       "prob": 0.0222
       }
      ]
     },
@@ -59,28 +63,28 @@
      "seed": 3,
      "teams": [
       {
-       "team": "CIN",
-       "prob": 0.28695
+       "team": "JAX",
+       "prob": 0.3059
       },
       {
-       "team": "JAX",
-       "prob": 0.2823
+       "team": "CIN",
+       "prob": 0.29165
       },
       {
        "team": "DEN",
-       "prob": 0.2428
+       "prob": 0.17455
       },
       {
        "team": "KC",
-       "prob": 0.1043
+       "prob": 0.13965
       },
       {
        "team": "PIT",
-       "prob": 0.04425
+       "prob": 0.05
       },
       {
        "team": "BUF",
-       "prob": 0.0367
+       "prob": 0.03585
       }
      ]
     },
@@ -89,31 +93,31 @@
      "teams": [
       {
        "team": "JAX",
-       "prob": 0.4416
+       "prob": 0.44185
       },
       {
        "team": "CIN",
-       "prob": 0.25655
+       "prob": 0.2846
       },
       {
        "team": "KC",
-       "prob": 0.1027
-      },
-      {
-       "team": "DEN",
-       "prob": 0.08915
+       "prob": 0.10965
       },
       {
        "team": "PIT",
-       "prob": 0.0462
+       "prob": 0.05165
+      },
+      {
+       "team": "DEN",
+       "prob": 0.0482
       },
       {
        "team": "HOU",
-       "prob": 0.04175
+       "prob": 0.0421
       },
       {
        "team": "BUF",
-       "prob": 0.0121
+       "prob": 0.0119
       }
      ]
     },
@@ -122,23 +126,23 @@
      "teams": [
       {
        "team": "KC",
-       "prob": 0.48185
-      },
-      {
-       "team": "PIT",
-       "prob": 0.2217
+       "prob": 0.43345
       },
       {
        "team": "DEN",
-       "prob": 0.2012
+       "prob": 0.3187
+      },
+      {
+       "team": "PIT",
+       "prob": 0.18305
       },
       {
        "team": "CIN",
-       "prob": 0.04995
+       "prob": 0.03815
       },
       {
        "team": "NE",
-       "prob": 0.0279
+       "prob": 0.016
       }
      ]
     },
@@ -147,39 +151,35 @@
      "teams": [
       {
        "team": "PIT",
-       "prob": 0.42085
-      },
-      {
-       "team": "KC",
-       "prob": 0.14955
+       "prob": 0.4553
       },
       {
        "team": "DEN",
-       "prob": 0.1119
-      },
-      {
-       "team": "NE",
-       "prob": 0.0915
+       "prob": 0.13805
       },
       {
        "team": "HOU",
-       "prob": 0.0837
+       "prob": 0.0846
+      },
+      {
+       "team": "NE",
+       "prob": 0.08435
+      },
+      {
+       "team": "KC",
+       "prob": 0.08115
       },
       {
        "team": "CIN",
-       "prob": 0.06305
+       "prob": 0.07735
       },
       {
        "team": "CLE",
-       "prob": 0.054
+       "prob": 0.0546
       },
       {
        "team": "JAX",
-       "prob": 0.0136
-      },
-      {
-       "team": "LV",
-       "prob": 0.011
+       "prob": 0.01395
       }
      ]
     },
@@ -188,39 +188,35 @@
      "teams": [
       {
        "team": "NE",
-       "prob": 0.32655
+       "prob": 0.33625
       },
       {
        "team": "CLE",
-       "prob": 0.19595
+       "prob": 0.20075
       },
       {
        "team": "HOU",
-       "prob": 0.1896
+       "prob": 0.1925
       },
       {
        "team": "PIT",
-       "prob": 0.1374
+       "prob": 0.1394
       },
       {
        "team": "LV",
-       "prob": 0.06385
-      },
-      {
-       "team": "KC",
-       "prob": 0.0305
+       "prob": 0.06255
       },
       {
        "team": "JAX",
-       "prob": 0.02245
+       "prob": 0.02385
       },
       {
        "team": "CIN",
-       "prob": 0.015
+       "prob": 0.0161
       },
       {
        "team": "DEN",
-       "prob": 0.01415
+       "prob": 0.0151
       }
      ]
     }
@@ -234,15 +230,15 @@
      "teams": [
       {
        "team": "SF",
-       "prob": 0.8788
+       "prob": 0.8813
       },
       {
        "team": "CHI",
-       "prob": 0.0837
+       "prob": 0.08245
       },
       {
        "team": "DET",
-       "prob": 0.0268
+       "prob": 0.0271
       }
      ]
     },
@@ -251,19 +247,19 @@
      "teams": [
       {
        "team": "CHI",
-       "prob": 0.36805
+       "prob": 0.3693
       },
       {
        "team": "MIN",
-       "prob": 0.3103
+       "prob": 0.31035
       },
       {
        "team": "DET",
-       "prob": 0.1898
+       "prob": 0.18945
       },
       {
        "team": "SF",
-       "prob": 0.1145
+       "prob": 0.11435
       },
       {
        "team": "NYG",
@@ -276,19 +272,19 @@
      "teams": [
       {
        "team": "NYG",
-       "prob": 0.5764
+       "prob": 0.576
       },
       {
        "team": "CAR",
-       "prob": 0.24465
+       "prob": 0.24425
       },
       {
        "team": "WAS",
-       "prob": 0.14525
+       "prob": 0.1451
       },
       {
        "team": "DAL",
-       "prob": 0.0115
+       "prob": 0.0121
       }
      ]
     },
@@ -297,27 +293,27 @@
      "teams": [
       {
        "team": "CAR",
-       "prob": 0.6489
+       "prob": 0.6469
       },
       {
        "team": "NYG",
-       "prob": 0.1598
-      },
-      {
-       "team": "WAS",
-       "prob": 0.0683
+       "prob": 0.1592
       },
       {
        "team": "TB",
-       "prob": 0.0666
+       "prob": 0.06885
+      },
+      {
+       "team": "WAS",
+       "prob": 0.06795
       },
       {
        "team": "ATL",
-       "prob": 0.02525
+       "prob": 0.0251
       },
       {
        "team": "DAL",
-       "prob": 0.02095
+       "prob": 0.022
       }
      ]
     },
@@ -325,24 +321,28 @@
      "seed": 5,
      "teams": [
       {
-       "team": "CHI",
-       "prob": 0.2801
+       "team": "MIN",
+       "prob": 0.31355
       },
       {
-       "team": "MIN",
-       "prob": 0.27965
+       "team": "CHI",
+       "prob": 0.308
       },
       {
        "team": "DET",
-       "prob": 0.25355
+       "prob": 0.28655
       },
       {
        "team": "LA",
-       "prob": 0.14605
+       "prob": 0.0461
       },
       {
        "team": "SEA",
-       "prob": 0.02875
+       "prob": 0.0328
+      },
+      {
+       "team": "GB",
+       "prob": 0.01175
       }
      ]
     },
@@ -351,27 +351,27 @@
      "teams": [
       {
        "team": "DET",
-       "prob": 0.24095
+       "prob": 0.26325
       },
       {
        "team": "MIN",
-       "prob": 0.23345
-      },
-      {
-       "team": "LA",
-       "prob": 0.20545
+       "prob": 0.2417
       },
       {
        "team": "CHI",
-       "prob": 0.1742
+       "prob": 0.174
+      },
+      {
+       "team": "LA",
+       "prob": 0.14265
       },
       {
        "team": "SEA",
-       "prob": 0.10645
+       "prob": 0.126
       },
       {
        "team": "GB",
-       "prob": 0.03285
+       "prob": 0.0447
       }
      ]
     },
@@ -380,31 +380,31 @@
      "teams": [
       {
        "team": "SEA",
-       "prob": 0.2503
+       "prob": 0.3154
       },
       {
        "team": "LA",
-       "prob": 0.2337
+       "prob": 0.22125
       },
       {
        "team": "DET",
-       "prob": 0.1859
-      },
-      {
-       "team": "MIN",
-       "prob": 0.12945
+       "prob": 0.15145
       },
       {
        "team": "GB",
-       "prob": 0.09935
+       "prob": 0.1272
+      },
+      {
+       "team": "MIN",
+       "prob": 0.0944
       },
       {
        "team": "CHI",
-       "prob": 0.07015
+       "prob": 0.0474
       },
       {
        "team": "WAS",
-       "prob": 0.02145
+       "prob": 0.02785
       }
      ]
     }
@@ -415,199 +415,208 @@
   {
    "team": "SF",
    "conference": "NFC",
-   "p_playoffs": 1.0000000000000002,
-   "p_divisional_round": 0.95955,
-   "p_conference_round": 0.6475,
-   "p_super_bowl_round": 0.43235,
-   "p_champion": 0.25955
+   "p_playoffs": 0.9999999999999999,
+   "p_divisional_round": 0.96065,
+   "p_conference_round": 0.6566,
+   "p_super_bowl_round": 0.4415,
+   "p_champion": 0.2699
   },
   {
    "team": "BUF",
    "conference": "AFC",
    "p_playoffs": 1.0,
-   "p_divisional_round": 0.9648,
-   "p_conference_round": 0.6888,
-   "p_super_bowl_round": 0.46005,
-   "p_champion": 0.25295
+   "p_divisional_round": 0.96685,
+   "p_conference_round": 0.68205,
+   "p_super_bowl_round": 0.44555,
+   "p_champion": 0.2421
   },
   {
    "team": "CHI",
    "conference": "NFC",
-   "p_playoffs": 0.9778,
-   "p_divisional_round": 0.67575,
-   "p_conference_round": 0.38945,
-   "p_super_bowl_round": 0.1886,
-   "p_champion": 0.0973
-  },
-  {
-   "team": "CIN",
-   "conference": "AFC",
-   "p_playoffs": 0.99615,
-   "p_divisional_round": 0.63955,
-   "p_conference_round": 0.32555,
-   "p_super_bowl_round": 0.14385,
-   "p_champion": 0.0642
-  },
-  {
-   "team": "JAX",
-   "conference": "AFC",
-   "p_playoffs": 0.9960499999999999,
-   "p_divisional_round": 0.65025,
-   "p_conference_round": 0.3216,
-   "p_super_bowl_round": 0.13895,
-   "p_champion": 0.06205
+   "p_playoffs": 0.9827499999999999,
+   "p_divisional_round": 0.67945,
+   "p_conference_round": 0.39295,
+   "p_super_bowl_round": 0.1894,
+   "p_champion": 0.1016
   },
   {
    "team": "MIN",
    "conference": "NFC",
-   "p_playoffs": 0.9637,
-   "p_divisional_round": 0.58845,
-   "p_conference_round": 0.2962,
-   "p_super_bowl_round": 0.12755,
-   "p_champion": 0.0593
+   "p_playoffs": 0.9708000000000001,
+   "p_divisional_round": 0.6101,
+   "p_conference_round": 0.3062,
+   "p_super_bowl_round": 0.13095,
+   "p_champion": 0.06365
   },
   {
-   "team": "DET",
-   "conference": "NFC",
-   "p_playoffs": 0.90395,
-   "p_divisional_round": 0.5349,
-   "p_conference_round": 0.24405,
-   "p_super_bowl_round": 0.1018,
-   "p_champion": 0.04715
-  },
-  {
-   "team": "DEN",
+   "team": "JAX",
    "conference": "AFC",
-   "p_playoffs": 0.9965499999999998,
-   "p_divisional_round": 0.5936,
-   "p_conference_round": 0.2682,
-   "p_super_bowl_round": 0.10515,
-   "p_champion": 0.0399
+   "p_playoffs": 0.9959000000000001,
+   "p_divisional_round": 0.6374,
+   "p_conference_round": 0.3082,
+   "p_super_bowl_round": 0.1373,
+   "p_champion": 0.0586
+  },
+  {
+   "team": "CIN",
+   "conference": "AFC",
+   "p_playoffs": 0.99595,
+   "p_divisional_round": 0.6357,
+   "p_conference_round": 0.3167,
+   "p_super_bowl_round": 0.1419,
+   "p_champion": 0.0585
   },
   {
    "team": "KC",
    "conference": "AFC",
-   "p_playoffs": 0.9924999999999999,
-   "p_divisional_round": 0.52505,
-   "p_conference_round": 0.2319,
-   "p_super_bowl_round": 0.0978,
-   "p_champion": 0.038
+   "p_playoffs": 0.99845,
+   "p_divisional_round": 0.5873,
+   "p_conference_round": 0.28885,
+   "p_super_bowl_round": 0.13005,
+   "p_champion": 0.05615
   },
   {
-   "team": "LA",
+   "team": "DET",
    "conference": "NFC",
-   "p_playoffs": 0.5881000000000001,
-   "p_divisional_round": 0.34665,
-   "p_conference_round": 0.1438,
-   "p_super_bowl_round": 0.06485,
-   "p_champion": 0.03235
+   "p_playoffs": 0.9248,
+   "p_divisional_round": 0.57455,
+   "p_conference_round": 0.267,
+   "p_super_bowl_round": 0.11,
+   "p_champion": 0.0491
+  },
+  {
+   "team": "DEN",
+   "conference": "AFC",
+   "p_playoffs": 0.99655,
+   "p_divisional_round": 0.5631,
+   "p_conference_round": 0.2432,
+   "p_super_bowl_round": 0.0941,
+   "p_champion": 0.03635
   },
   {
    "team": "SEA",
    "conference": "NFC",
-   "p_playoffs": 0.38560000000000005,
-   "p_divisional_round": 0.1975,
-   "p_conference_round": 0.0769,
-   "p_super_bowl_round": 0.03635,
-   "p_champion": 0.01645
+   "p_playoffs": 0.47430000000000005,
+   "p_divisional_round": 0.2417,
+   "p_conference_round": 0.0919,
+   "p_super_bowl_round": 0.0433,
+   "p_champion": 0.01995
+  },
+  {
+   "team": "LA",
+   "conference": "NFC",
+   "p_playoffs": 0.4106,
+   "p_divisional_round": 0.21545,
+   "p_conference_round": 0.081,
+   "p_super_bowl_round": 0.0349,
+   "p_champion": 0.0147
   },
   {
    "team": "PIT",
    "conference": "AFC",
-   "p_playoffs": 0.9011,
-   "p_divisional_round": 0.33605,
-   "p_conference_round": 0.10325,
-   "p_super_bowl_round": 0.0358,
-   "p_champion": 0.01025
+   "p_playoffs": 0.9024999999999999,
+   "p_divisional_round": 0.3291,
+   "p_conference_round": 0.10145,
+   "p_super_bowl_round": 0.03425,
+   "p_champion": 0.0102
   },
   {
    "team": "CAR",
    "conference": "NFC",
-   "p_playoffs": 0.8953,
-   "p_divisional_round": 0.28505,
-   "p_conference_round": 0.08565,
-   "p_super_bowl_round": 0.02,
-   "p_champion": 0.0062
+   "p_playoffs": 0.89305,
+   "p_divisional_round": 0.2876,
+   "p_conference_round": 0.0864,
+   "p_super_bowl_round": 0.02125,
+   "p_champion": 0.006
   },
   {
    "team": "NYG",
    "conference": "NFC",
-   "p_playoffs": 0.7577999999999999,
-   "p_divisional_round": 0.2469,
-   "p_conference_round": 0.07255,
-   "p_super_bowl_round": 0.01685,
-   "p_champion": 0.0053
+   "p_playoffs": 0.7601499999999999,
+   "p_divisional_round": 0.24345,
+   "p_conference_round": 0.0683,
+   "p_super_bowl_round": 0.01525,
+   "p_champion": 0.004
   },
   {
    "team": "HOU",
    "conference": "AFC",
-   "p_playoffs": 0.32615,
-   "p_divisional_round": 0.12405,
-   "p_conference_round": 0.0351,
-   "p_super_bowl_round": 0.0123,
-   "p_champion": 0.004
+   "p_playoffs": 0.32705,
+   "p_divisional_round": 0.12065,
+   "p_conference_round": 0.03355,
+   "p_super_bowl_round": 0.01125,
+   "p_champion": 0.0035
   },
   {
    "team": "GB",
    "conference": "NFC",
-   "p_playoffs": 0.14395,
-   "p_divisional_round": 0.05815,
-   "p_conference_round": 0.0167,
-   "p_super_bowl_round": 0.00645,
+   "p_playoffs": 0.1856,
+   "p_divisional_round": 0.07415,
+   "p_conference_round": 0.01935,
+   "p_super_bowl_round": 0.00665,
    "p_champion": 0.0023
-  },
-  {
-   "team": "NE",
-   "conference": "AFC",
-   "p_playoffs": 0.44630000000000003,
-   "p_divisional_round": 0.1041,
-   "p_conference_round": 0.01775,
-   "p_super_bowl_round": 0.00445,
-   "p_champion": 0.0012
   },
   {
    "team": "WAS",
    "conference": "NFC",
-   "p_playoffs": 0.24049999999999996,
-   "p_divisional_round": 0.07095,
-   "p_conference_round": 0.01945,
-   "p_super_bowl_round": 0.004,
-   "p_champion": 0.00105
+   "p_playoffs": 0.24830000000000002,
+   "p_divisional_round": 0.07615,
+   "p_conference_round": 0.02185,
+   "p_super_bowl_round": 0.0047,
+   "p_champion": 0.0017
+  },
+  {
+   "team": "NE",
+   "conference": "AFC",
+   "p_playoffs": 0.43689999999999996,
+   "p_divisional_round": 0.0985,
+   "p_conference_round": 0.0176,
+   "p_super_bowl_round": 0.00395,
+   "p_champion": 0.00085
   },
   {
    "team": "CLE",
    "conference": "AFC",
-   "p_playoffs": 0.26435000000000003,
-   "p_divisional_round": 0.04795,
-   "p_conference_round": 0.00585,
-   "p_super_bowl_round": 0.00115,
-   "p_champion": 0.00015
+   "p_playoffs": 0.26825,
+   "p_divisional_round": 0.0478,
+   "p_conference_round": 0.00675,
+   "p_super_bowl_round": 0.0012,
+   "p_champion": 0.00025
   },
   {
    "team": "DAL",
    "conference": "NFC",
-   "p_playoffs": 0.03425,
-   "p_divisional_round": 0.01045,
-   "p_conference_round": 0.0023,
-   "p_super_bowl_round": 0.00045,
-   "p_champion": 0.00015
+   "p_playoffs": 0.03715,
+   "p_divisional_round": 0.01085,
+   "p_conference_round": 0.00285,
+   "p_super_bowl_round": 0.00065,
+   "p_champion": 0.00025
   },
   {
    "team": "TB",
    "conference": "NFC",
-   "p_playoffs": 0.07110000000000001,
-   "p_divisional_round": 0.01835,
-   "p_conference_round": 0.00385,
-   "p_super_bowl_round": 0.0006,
-   "p_champion": 0.00015
+   "p_playoffs": 0.07465,
+   "p_divisional_round": 0.01945,
+   "p_conference_round": 0.00455,
+   "p_super_bowl_round": 0.0012,
+   "p_champion": 0.0002
   },
   {
    "team": "LV",
    "conference": "AFC",
-   "p_playoffs": 0.07555,
-   "p_divisional_round": 0.01355,
-   "p_conference_round": 0.00185,
+   "p_playoffs": 0.07285,
+   "p_divisional_round": 0.01275,
+   "p_conference_round": 0.00145,
    "p_super_bowl_round": 0.00045,
+   "p_champion": 0.0001
+  },
+  {
+   "team": "ATL",
+   "conference": "NFC",
+   "p_playoffs": 0.02595,
+   "p_divisional_round": 0.0044,
+   "p_conference_round": 0.00085,
+   "p_super_bowl_round": 0.0002,
    "p_champion": 0.00005
   },
   {
@@ -620,20 +629,11 @@
    "p_champion": 0.0
   },
   {
-   "team": "ATL",
-   "conference": "NFC",
-   "p_playoffs": 0.0261,
-   "p_divisional_round": 0.0054,
-   "p_conference_round": 0.0013,
-   "p_super_bowl_round": 0.0001,
-   "p_champion": 0.0
-  },
-  {
    "team": "BAL",
    "conference": "AFC",
-   "p_playoffs": 0.00315,
-   "p_divisional_round": 0.00035,
-   "p_conference_round": 0.0,
+   "p_playoffs": 0.00335,
+   "p_divisional_round": 0.0005,
+   "p_conference_round": 0.0002,
    "p_super_bowl_round": 0.0,
    "p_champion": 0.0
   },
@@ -641,7 +641,7 @@
    "team": "IND",
    "conference": "AFC",
    "p_playoffs": 0.00005,
-   "p_divisional_round": 0.00005,
+   "p_divisional_round": 0.0,
    "p_conference_round": 0.0,
    "p_super_bowl_round": 0.0,
    "p_champion": 0.0
@@ -668,27 +668,27 @@
    "team": "NO",
    "conference": "NFC",
    "p_playoffs": 0.0086,
-   "p_divisional_round": 0.0013,
-   "p_conference_round": 0.0002,
-   "p_super_bowl_round": 0.00005,
+   "p_divisional_round": 0.00115,
+   "p_conference_round": 0.0001,
+   "p_super_bowl_round": 0.0,
    "p_champion": 0.0
   },
   {
    "team": "NYJ",
    "conference": "AFC",
-   "p_playoffs": 0.0021,
-   "p_divisional_round": 0.00065,
-   "p_conference_round": 0.00015,
-   "p_super_bowl_round": 0.00005,
+   "p_playoffs": 0.0021999999999999997,
+   "p_divisional_round": 0.00035,
+   "p_conference_round": 0.0,
+   "p_super_bowl_round": 0.0,
    "p_champion": 0.0
   },
   {
    "team": "PHI",
    "conference": "NFC",
-   "p_playoffs": 0.00325,
-   "p_divisional_round": 0.00065,
+   "p_playoffs": 0.0033000000000000004,
+   "p_divisional_round": 0.0009,
    "p_conference_round": 0.0001,
-   "p_super_bowl_round": 0.0,
+   "p_super_bowl_round": 0.00005,
    "p_champion": 0.0
   },
   {
