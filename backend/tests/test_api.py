@@ -68,7 +68,12 @@ def test_whatif_rating_boost_helps_and_validates():
     assert r.status_code == 200
     out = {t["team"]: t for t in r.json()["teams"]}
     assert len(out) == 32 and out["CHI"]["elo"] == pytest.approx(base["CHI"]["elo"] + 150, abs=0.1)
-    assert out["CHI"]["exp_wins"] > base["CHI"]["exp_wins"] + 0.5
+    # The boost can only change games not yet played: about +0.1 wins per remaining game.
+    left = sum(not g["played"] for g in client.get("/api/teams/CHI").json()["games"])
+    if left:
+        assert out["CHI"]["exp_wins"] > base["CHI"]["exp_wins"] + 0.1 * left
+    else:
+        assert out["CHI"]["exp_wins"] == pytest.approx(base["CHI"]["exp_wins"])
     assert client.post("/api/whatif", json={"rating_adjustments": {"XXX": 10}}).status_code == 422
     assert client.post("/api/whatif", json={"rating_adjustments": {"CHI": 999}}).status_code == 422
     assert client.post("/api/whatif", json={"n_sims": 5}).status_code == 422
